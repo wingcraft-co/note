@@ -1,6 +1,6 @@
 // note.wingcraft.co/muse
 // 초대코드는 아래 INVITE_CODE 한 곳만 바꾸면 됩니다. 비워 두면 "코드 준비 중"으로 보입니다.
-const INVITE_CODE = "";
+const INVITE_CODE = "3QMKJI";
 
 export default {
   slug: "muse",
@@ -30,11 +30,11 @@ export default {
       kicker: "STEP 1",
       title: "Muse 가입하기",
       steps: [
-        { title: "웹", body: "muse.ai 에서 바로 가입" },
+        { title: "웹", body: "muse.ai/join 에서 바로 가입" },
         { title: "아이폰", body: "App Store에서 ‘Muse’ 검색 — 개발자가 Meta인지 확인" },
         { title: "안드로이드", body: "Google Play에서 ‘Muse’ 검색 — 개발자가 Meta인지 확인" },
       ],
-      links: [{ label: "muse.ai 열기", href: "https://muse.ai/", event: "muse_signup" }],
+      links: [{ label: "Muse 가입하기", href: "https://muse.ai/join", event: "muse_signup" }],
       foot: "비슷한 이름의 다른 앱이 많아요. 개발자 이름을 꼭 확인하세요.",
     },
     {
@@ -42,7 +42,7 @@ export default {
       kicker: "STEP 2",
       title: "초대코드 넣는 곳",
       steps: [
-        { title: "설정 열기", body: "앱·웹 모두 설정(Settings)으로 들어가요." },
+        { title: "설정 열기", body: "앱·웹 모두 설정(Settings)으로 들어가요. 초대 메시지에도 ‘설정에서 코드 입력’이라고 나와 있어요." },
         { title: "일반 → 초대코드 입력", body: "General → Redeem invite code. 버전에 따라 ‘Have an invite code’로 보이거나 설정 바로 아래에 있어요." },
         { title: "붙여넣고 확인", body: "확인을 누른 뒤 토큰 잔액이 늘었는지 꼭 확인하세요." },
       ],
