@@ -4,16 +4,16 @@ const INVITE_CODE = "3QMKJI";
 
 export default {
   slug: "muse",
-  title: "Muse 초대코드 10억 토큰 받는 법 — 가입부터 코드 입력까지",
+  title: "Muse 초대코드 10억 토큰 받는 법 — 한국 출시, 가입부터 코드 입력까지",
   description:
-    "Meta의 AI 앱 Muse 초대코드를 가입 후 48시간 안에 넣으면 나와 코드 주인이 각각 10억 토큰을 받아요. 가입하는 곳, 코드 넣는 메뉴, 안 될 때 확인할 것까지 카드로 정리했어요.",
+    "12월 10일 한국에 정식 출시된 Meta의 AI 앱 Muse. 초대코드를 가입 후 48시간 안에 넣으면 나와 코드 주인이 각각 10억 토큰을 받아요. 가입하는 곳, 코드 넣는 메뉴, 안 될 때 확인할 것까지 카드로 정리했어요.",
   updated: "2026-12-12",
   theme: { bg: "#140f2e", fg: "#f4f1ff", accent: "#c6ff3d", soft: "#2a2160" },
-  keywords: ["Muse 초대코드", "Muse invite code", "Muse 10억 토큰", "Meta Muse", "Muse 가입"],
+  keywords: ["Muse 초대코드", "뮤즈 초대코드", "메타 뮤즈", "Muse 한국 출시", "Muse invite code", "Muse 10억 토큰", "Meta Muse", "Muse 가입"],
   cards: [
     {
       type: "cover",
-      kicker: "Muse 초대 이벤트",
+      kicker: "Muse 한국 출시 · 초대 이벤트",
       title: "가입하고 48시간 안에\n코드 넣으면\n10억 토큰",
       lead: "코드를 넣은 나도, 코드 주인도 각각 10억 토큰을 받아요.",
       cta: "초대코드 바로 복사하기 ↓",
@@ -24,6 +24,17 @@ export default {
       code: INVITE_CODE,
       note: "코드마다 쓸 수 있는 횟수가 정해져 있어요. 안 들어가면 이미 다 찬 거예요.",
       disclosure: "이 코드는 페이지 운영자 본인의 코드라, 쓰시면 운영자도 토큰을 받아요.",
+    },
+    {
+      type: "list",
+      kicker: "한국도 돼요",
+      title: "12월 10일 한국 정식 출시",
+      items: [
+        "Meta가 2026년 12월 10일 Muse를 한국에 정식 출시했어요.",
+        "한국 계정으로 App Store·Google Play·muse.ai에서 바로 가입할 수 있어요.",
+        "가입했다면 지금부터 48시간이 카운트다운이에요. 오늘 코드를 넣어 두세요.",
+      ],
+      links: [{ label: "Meta 공식 발표 보기", href: "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/", event: "meta_newsroom" }],
     },
     {
       type: "steps",
@@ -61,16 +72,6 @@ export default {
     },
     {
       type: "list",
-      kicker: "가입이 안 될 때",
-      title: "지원 국가를 먼저 확인",
-      items: [
-        "2026년 12월 기준 미국·캐나다·일본·싱가포르·호주에서 열렸다고 알려져 있어요.",
-        "앱스토어 계정의 국가 기준이라, 지원 국가가 아니면 대기 명단만 보일 수 있어요.",
-        "한국은 아직 공식 지원 목록에서 확인되지 않았어요. 열리면 이 페이지에 바로 업데이트할게요.",
-      ],
-    },
-    {
-      type: "list",
       kicker: "나도 받기",
       title: "내 코드로 친구 초대",
       items: [
@@ -90,7 +91,7 @@ export default {
     },
   ],
   sources: [
-    "Muse 앱 화면과 공개된 이용 후기·가이드를 바탕으로 2026-12-12에 정리했어요.",
+    "Meta 한국 뉴스룸 발표(2026-12-10), Muse 앱 화면, 공개된 이용 가이드를 바탕으로 2026-12-12에 정리했어요.",
     "Meta의 공식 안내와 다를 수 있어요. 메뉴 이름·보상은 앱 안의 안내가 최종이에요.",
     "이 페이지는 Meta와 관련이 없는 개인 운영 페이지예요.",
   ],

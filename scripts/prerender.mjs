@@ -13,8 +13,12 @@ const template = await readFile(new URL("index.html", dist), "utf8");
 const slugs = new Set();
 for (const note of notes) {
   if (!/^[a-z0-9][a-z0-9-]*$/.test(note.slug)) throw new Error(`Bad slug: ${note.slug}`);
-  if (["assets", "api", "og"].includes(note.slug) || slugs.has(note.slug)) throw new Error(`Reserved or duplicate slug: ${note.slug}`);
+  if (["assets", "api", "og", "notes"].includes(note.slug) || slugs.has(note.slug)) throw new Error(`Reserved or duplicate slug: ${note.slug}`);
   slugs.add(note.slug);
+  for (const c of note.cards.filter((c) => c.type === "image")) {
+    if (!c.src?.startsWith("/") || !c.alt) throw new Error(`${note.slug}: image card needs an absolute src and alt`);
+    if (!existsSync(new URL("." + c.src, dist))) throw new Error(`${note.slug}: missing image ${c.src} (public${c.src})`);
+  }
   const og = `/og/${note.slug}.png`;
   const html = fillTemplate(template, renderNote(note, site, { ogImage: existsSync(new URL("." + og, dist)) ? og : undefined }));
   await mkdir(new URL(`${note.slug}/`, dist), { recursive: true });

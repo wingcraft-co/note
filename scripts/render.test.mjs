@@ -42,3 +42,9 @@ test("utm params and template filling", () => {
   assert.equal(fillTemplate("<!--note:head-->|<!--note:body-->", { head: "$&h", body: "b" }), "$&h|b");
   assert.throws(() => fillTemplate("<html>", { head: "", body: "" }));
 });
+
+test("image card renders lazy img with alt", () => {
+  const note = { ...notes[0], cards: [{ type: "image", title: "t", src: "/notes/x/a.png", alt: "설정 화면", caption: "c" }] };
+  const { body } = renderNote(note, site);
+  assert.match(body, /<img src="\/notes\/x\/a\.png" alt="설정 화면" loading="lazy"/);
+});

@@ -30,9 +30,11 @@
 | `steps` | 번호 단계 | `kicker`, `title`, `steps[{title, body}]`, `links[{label, href, event}]`, `foot` |
 | `list` | 점 목록 | `kicker`, `title`, `items[]`, `links`, `foot` |
 | `faq` | 질문·답(검색 FAQ 구조화 데이터도 생성) | `title`, `items[{q, a}]` |
+| `image` | 스크린샷 | `kicker`, `title`, `src`(`/notes/<slug>/파일.png`, `public/` 아래에 둠), `alt`, `caption`, `width`·`height`(선택), `foot` |
 | `promo` | 우리 서비스 카드를 이 위치에 | `id`(`content/promos.mjs`의 키) |
 
 `promo`로 쓰지 않은 서비스는 노트 끝에 자동으로 붙습니다. 서비스 문구는 `content/promos.mjs` 한 곳에서 바꿉니다.
+스크린샷은 이름·이메일·전화번호 같은 개인정보를 가린 뒤 넣고, 파일이 없으면 빌드가 실패합니다.
 공유 미리보기 이미지는 `public/og/<slug>.png`(1200×630)를 두면 자동으로 `og:image`에 들어갑니다.
 
 ## 분석 (GA4 · Clarity)
